@@ -1,0 +1,17 @@
+name: dart_libp2p_pnet
+description: >
+  libp2p Private Network (PNET) V1 — Kubo-compatible swarm.key codec and
+  XSalsa20 stream primitives for dart_libp2p.
+version: 0.1.0
+homepage: https://github.com/stephanfeb/dart_libp2p
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  convert: ^3.1.0
+  crypto: ^3.0.3
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.25.0
