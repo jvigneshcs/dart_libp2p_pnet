@@ -3,8 +3,11 @@
 export 'src/codec/decode_v1_psk.dart';
 export 'src/codec/generate_v1_psk.dart';
 export 'src/codec/private_shared_key.dart';
+export 'src/conn/pnet_byte_conn.dart';
+export 'src/conn/protected_connection.dart';
 export 'src/crypto/xsalsa20_stream.dart';
 export 'src/errors/pnet_errors.dart';
+export 'src/protector/psk_protector.dart';
 
 import 'dart:io';
 

@@ -23,3 +23,9 @@ final class InvalidPskLengthException extends PnetException {
 final class InvalidCipherParameterException extends PnetException {
   const InvalidCipherParameterException(super.message);
 }
+
+/// Failed to read the 24-byte PNET nonce from the wire.
+final class PnetShortNonceException extends PnetException {
+  PnetShortNonceException(int got)
+      : super('could not read full nonce (expected 24 bytes, got $got)');
+}
